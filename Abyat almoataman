@@ -1,0 +1,81 @@
+# Abyat Al-Mu'taman (أبيات المؤتمن)
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abyat Al-Mu'taman</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Abyat Al-Mu'taman</h1>
+        <nav>
+            <ul>
+                <li><a href="#classical-poetry">Classical Poetry (الشعر العمودي)</a></li>
+                <li><a href="#free-verse">Free Verse (الشعر الحر)</a></li>
+                <li><a href="#novels">Novels (الروايات)</a></li>
+                <li><a href="#short-stories">Short Stories (القصص)</a></li>
+                <li><a href="#reflections">Reflections/Thoughts (الخواطر)</a></li>
+                <li><a href="#prose">Prose (النثر)</a></li>
+                <li><a href="#muwashshahat">Muwashshahat (الموشحات)</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="classical-poetry">
+            <h2>Classical Poetry (الشعر العمودي)</h2>
+            <ul>
+                <li>Ghazal / Romance (الغزل)</li>
+                <li>Pride & Enthusiasm (الفخر والحماسة)</li>
+                <li>Eulogy / Praise (المدح)</li>
+                <li>Elegy / Lamentation (الرثاء)</li>
+                <li>Satire (الهجاء)</li>
+                <li>Wisdom & Asceticism (الحكمة والزهد)</li>
+            </ul>
+        </section>
+
+        <section id="free-verse">
+            <h2>Free Verse (الشعر الحر)</h2>
+            <ul>
+                <li>Description (الوصف)</li>
+                <li>Didactic Poetry (الشعر التعليمي)</li>
+                <li>Political Poetry (الشعر السياسي)</li>
+                <li>Parodies / Mock Poetry (المعارضات)</li>
+            </ul>
+        </section>
+
+        <section id="novels">
+            <h2>Novels (الروايات)</h2>
+        </section>
+
+        <section id="short-stories">
+            <h2>Short Stories (القصص)</h2>
+        </section>
+
+        <section id="reflections">
+            <h2>Reflections/Thoughts (الخواطر)</h2>
+        </section>
+
+        <section id="prose">
+            <h2>Prose (النثر)</h2>
+        </section>
+
+        <section id="muwashshahat">
+            <h2>Muwashshahat (الموشحات)</h2>
+        </section>
+    </main>
+
+    <footer>
+        <button id="add-post" style="display:none;">Add Post</button>
+        <script>
+            const owner = true; // Change to false for public view
+            if (owner) {
+                document.getElementById('add-post').style.display = 'block';
+            }
+        </script>
+    </footer>
+</body>
+</html>
